@@ -4,7 +4,7 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 0,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -27,7 +27,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -39,6 +39,36 @@
                         "enablevscroll": 0,
                         "visible": 1,
                         "boxes": [
+                            {
+                                "box": {
+                                    "fontface": 0,
+                                    "fontname": "Arial",
+                                    "fontsize": 12.0,
+                                    "id": "obj-24",
+                                    "linecount": 17,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 560.0, 483.0, 81.0, 234.0 ],
+                                    "presentation": 1,
+                                    "presentation_linecount": 6,
+                                    "presentation_rect": [ 258.0, 128.26086711883545, 230.0, 87.0 ],
+                                    "style": "ste.snip",
+                                    "text": "snippet for jit.fx.slide\nwith additional float32 conversion for better slide quality\n\npixelwise temporal envelope follower...\nuse it to make trails and ghosty images",
+                                    "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-72",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "jit_gl_texture", "" ],
+                                    "patching_rect": [ 102.0, 310.0, 147.0, 22.0 ],
+                                    "text": "jit.gl.texture @type float32"
+                                }
+                            },
                             {
                                 "box": {
                                     "comment": "slide_down",
@@ -232,7 +262,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -478,7 +508,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -488,12 +518,12 @@
                                             {
                                                 "box": {
                                                     "id": "obj-3",
-                                                    "linecount": 4,
+                                                    "linecount": 5,
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
-                                                    "patching_rect": [ 6.0, 67.0, 315.0, 60.0 ],
-                                                    "text": "snippet for jit.fx.slide\n\npixelwise temporal envelope follower...\nuse it to make trails and ghosty images"
+                                                    "patching_rect": [ 6.0, 67.0, 315.0, 74.0 ],
+                                                    "text": "snippet for jit.fx.slide\nwith additional float32 conversion for better slide quality\n\npixelwise temporal envelope follower...\nuse it to make trails and ghosty images"
                                                 }
                                             },
                                             {
@@ -598,7 +628,7 @@
                                     "patching_rect": [ 450.0, 249.0, 458.0, 56.0 ],
                                     "presentation": 1,
                                     "presentation_linecount": 2,
-                                    "presentation_rect": [ 131.67016059160233, 96.0, 256.0, 106.0 ],
+                                    "presentation_rect": [ 141.0, 89.0, 256.0, 106.0 ],
                                     "text": "LOCK THIS PATCH!!!",
                                     "textcolor": [ 0.993154764175415, 0.507667601108551, 0.122715823352337, 1.0 ]
                                 }
@@ -803,7 +833,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1925,8 +1955,7 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-25", 0 ],
-                                    "midpoints": [ 206.0, 335.890625, 111.5, 335.890625 ],
+                                    "destination": [ "obj-72", 0 ],
                                     "source": [ "obj-37", 1 ]
                                 }
                             },
@@ -1972,6 +2001,13 @@
                                 "patchline": {
                                     "destination": [ "obj-5", 0 ],
                                     "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 0 ],
+                                    "midpoints": [ 111.5, 335.890625, 111.5, 335.890625 ],
+                                    "source": [ "obj-72", 0 ]
                                 }
                             },
                             {
