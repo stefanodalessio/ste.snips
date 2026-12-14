@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 625.0, 211.0, 251.0, 194.0 ],
+        "rect": [ 326.0, 262.0, 251.0, 194.0 ],
         "description": "95 x 22, containing 1 object",
         "boxes": [
             {
@@ -32,10 +32,82 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 100.0, 100.0, 1528.0, 917.0 ],
+                        "rect": [ 1228.0, 717.0, 500.0, 300.0 ],
+                        "toolbarvisible": 0,
                         "toolbars_unpinned_last_save": 15,
-                        "visible": 1,
+                        "enablehscroll": 0,
+                        "enablevscroll": 0,
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-131",
+                                    "linecount": 2,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 2083.0, 440.0, 150.0, 33.0 ],
+                                    "text": "sends scripting name and hierarchy location over"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-10000",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1976.0, 473.0, 63.0, 22.0 ],
+                                    "text": "prepend n"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "filename": "getHover.js",
+                                    "id": "obj-34",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1976.0, 502.0, 163.0, 22.0 ],
+                                    "saved_object_attributes": {
+                                        "embed": 0,
+                                        "parameter_enable": 0
+                                    },
+                                    "text": "v8 getHover.js",
+                                    "textfile": {
+                                        "filename": "getHover.js",
+                                        "flags": 0,
+                                        "embed": 0,
+                                        "autowatch": 1
+                                    }
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-60",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "", "", "", "" ],
+                                    "patching_rect": [ 1976.0, 440.0, 100.0, 22.0 ],
+                                    "saved_object_attributes": {
+                                        "mode": 0
+                                    },
+                                    "text": "hover",
+                                    "varname": "hv_obj"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-82",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 1976.0, 531.0, 132.0, 22.0 ],
+                                    "text": "send ste.snips.hovered",
+                                    "varname": "hv_send"
+                                }
+                            },
                             {
                                 "box": {
                                     "activebgcolor": [ 0.137254901960784, 0.137254901960784, 0.137254901960784, 1.0 ],
@@ -140,7 +212,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
-                                    "patching_rect": [ 1797.5, 468.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 1738.0, 468.0, 29.5, 22.0 ],
                                     "text": "+ 1"
                                 }
                             },
@@ -151,7 +223,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "" ],
-                                    "patching_rect": [ 1787.0, 622.0, 51.0, 22.0 ],
+                                    "patching_rect": [ 1727.0, 622.0, 51.0, 22.0 ],
                                     "text": "zl.group"
                                 }
                             },
@@ -162,7 +234,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 3,
                                     "outlettype": [ "bang", "bang", "int" ],
-                                    "patching_rect": [ 1895.0, 475.0, 40.0, 22.0 ],
+                                    "patching_rect": [ 1835.0, 475.0, 40.0, 22.0 ],
                                     "text": "uzi"
                                 }
                             },
@@ -173,7 +245,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 1884.0, 533.0, 112.0, 22.0 ],
+                                    "patching_rect": [ 1824.0, 533.0, 112.0, 22.0 ],
                                     "text": "prepend floatoutput"
                                 }
                             },
@@ -184,7 +256,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 1787.0, 500.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 1727.0, 500.0, 29.5, 22.0 ],
                                     "text": "pak"
                                 }
                             },
@@ -195,7 +267,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 1787.0, 533.0, 87.0, 22.0 ],
+                                    "patching_rect": [ 1727.0, 533.0, 87.0, 22.0 ],
                                     "text": "prepend range"
                                 }
                             },
@@ -206,7 +278,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 1787.0, 577.0, 49.0, 22.0 ],
+                                    "patching_rect": [ 1727.0, 577.0, 49.0, 22.0 ],
                                     "text": "random"
                                 }
                             },
@@ -229,7 +301,7 @@
                                     "outlettype": [ "", "" ],
                                     "parameter_enable": 1,
                                     "parameter_mappable": 0,
-                                    "patching_rect": [ 1895.0, 435.0, 107.0, 20.0 ],
+                                    "patching_rect": [ 1835.0, 435.0, 107.0, 20.0 ],
                                     "presentation": 1,
                                     "presentation_rect": [ 420.6666792035103, 132.66667062044144, 64.00000190734863, 26.000000774860382 ],
                                     "saved_attribute_attributes": {
@@ -663,7 +735,8 @@
                                     "presentation_rect": [ 442.0, 276.0, 46.0, 22.0 ],
                                     "textcolor": [ 0.638382196426392, 0.254104733467102, 1.0, 1.0 ],
                                     "triangle": 0,
-                                    "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ]
+                                    "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
+                                    "varname": "out"
                                 }
                             },
                             {
@@ -4580,7 +4653,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[8]"
+                                    "varname": "stepNum[1]"
                                 }
                             },
                             {
@@ -4627,7 +4700,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[7]"
+                                    "varname": "seqPhase[1]"
                                 }
                             },
                             {
@@ -4674,7 +4747,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[6]"
+                                    "varname": "stepDur[1]"
                                 }
                             },
                             {
@@ -4721,7 +4794,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[5]"
+                                    "varname": "seqDur[1]"
                                 }
                             },
                             {
@@ -4768,7 +4841,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[2]"
+                                    "varname": "stepFreq[1]"
                                 }
                             },
                             {
@@ -4892,7 +4965,7 @@
                                     "textcolor": [ 0.349019607843137, 0.349019607843137, 0.349019607843137, 1.0 ],
                                     "triangle": 0,
                                     "tricolor": [ 0.084130473434925, 0.084130473434925, 0.084130473434925, 1.0 ],
-                                    "varname": "Xval[1]"
+                                    "varname": "seqFreq[1]"
                                 }
                             },
                             {
@@ -6999,13 +7072,7 @@
                                     "outlettype": [ "", "", "", "" ],
                                     "patching_rect": [ 1689.0, 368.0, 97.0, 34.0 ],
                                     "restore": {
-                                        "Xval[1]": [ 0.2 ],
-                                        "Xval[2]": [ 3.2 ],
-                                        "Xval[5]": [ 5000.0 ],
-                                        "Xval[6]": [ 312.5 ],
-                                        "Xval[7]": [ 0.373400056129323 ],
-                                        "Xval[8]": [ 6.0 ],
-                                        "_edit": [ 1.0 ],
+                                        "_edit": [ 0.0 ],
                                         "driveMode": [ 0 ],
                                         "enable": [ 1 ],
                                         "floats": [ 0.0 ],
@@ -7015,39 +7082,28 @@
                                         "max": [ 80 ],
                                         "min": [ 50 ],
                                         "nextStep": [ 0.0 ],
+                                        "out": [ 50.0 ],
                                         "preset": [ 3.12 ],
                                         "random": [ 0.0 ],
                                         "seq": [ 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50 ],
                                         "seqDur": [ 5000.0 ],
+                                        "seqDur[1]": [ 5000.0 ],
                                         "seqFreq": [ 0.2 ],
+                                        "seqFreq[1]": [ 0.2 ],
                                         "seqPhase": [ 0.0 ],
-                                        "slider": [ 5 ],
+                                        "seqPhase[1]": [ 0.5166000969708047 ],
+                                        "slider": [ 8 ],
                                         "stepDur": [ 312.5 ],
+                                        "stepDur[1]": [ 312.5 ],
                                         "stepFreq": [ 3.2 ],
+                                        "stepFreq[1]": [ 3.2 ],
                                         "stepNum": [ 1 ],
+                                        "stepNum[1]": [ 9.0 ],
                                         "stepsX": [ 16 ],
                                         "stepsX[1]": [ 0 ],
                                         "sync": [ 0.0 ]
                                     },
                                     "restore_extra": {
-                                        "Xval[1]": {
-                                            "id": "obj-233"
-                                        },
-                                        "Xval[2]": {
-                                            "id": "obj-246"
-                                        },
-                                        "Xval[5]": {
-                                            "id": "obj-248"
-                                        },
-                                        "Xval[6]": {
-                                            "id": "obj-250"
-                                        },
-                                        "Xval[7]": {
-                                            "id": "obj-252"
-                                        },
-                                        "Xval[8]": {
-                                            "id": "obj-254"
-                                        },
                                         "_edit": {
                                             "id": "obj-32"
                                         },
@@ -7078,6 +7134,9 @@
                                         "nextStep": {
                                             "id": "obj-198"
                                         },
+                                        "out": {
+                                            "id": "obj-128"
+                                        },
                                         "preset": {
                                             "id": "obj-124"
                                         },
@@ -7090,11 +7149,20 @@
                                         "seqDur": {
                                             "id": "obj-190"
                                         },
+                                        "seqDur[1]": {
+                                            "id": "obj-248"
+                                        },
                                         "seqFreq": {
                                             "id": "obj-20"
                                         },
+                                        "seqFreq[1]": {
+                                            "id": "obj-233"
+                                        },
                                         "seqPhase": {
                                             "id": "obj-194"
+                                        },
+                                        "seqPhase[1]": {
+                                            "id": "obj-252"
                                         },
                                         "slider": {
                                             "id": "obj-240"
@@ -7102,11 +7170,20 @@
                                         "stepDur": {
                                             "id": "obj-192"
                                         },
+                                        "stepDur[1]": {
+                                            "id": "obj-250"
+                                        },
                                         "stepFreq": {
                                             "id": "obj-186"
                                         },
+                                        "stepFreq[1]": {
+                                            "id": "obj-246"
+                                        },
                                         "stepNum": {
                                             "id": "obj-199"
+                                        },
+                                        "stepNum[1]": {
+                                            "id": "obj-254"
                                         },
                                         "stepsX": {
                                             "id": "obj-75"
@@ -7226,6 +7303,12 @@
                                 "patchline": {
                                     "destination": [ "obj-84", 0 ],
                                     "source": [ "obj-100", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-34", 0 ],
+                                    "source": [ "obj-10000", 0 ]
                                 }
                             },
                             {
@@ -8029,6 +8112,12 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-82", 0 ],
+                                    "source": [ "obj-34", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-113", 0 ],
                                     "source": [ "obj-36", 0 ]
                                 }
@@ -8468,6 +8557,12 @@
                                 "patchline": {
                                     "destination": [ "obj-111", 0 ],
                                     "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-10000", 0 ],
+                                    "source": [ "obj-60", 0 ]
                                 }
                             },
                             {

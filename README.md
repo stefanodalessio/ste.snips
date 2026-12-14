@@ -45,31 +45,19 @@ to Vienna's [MA7](https://www.wien.gv.at/kultur/abteilung/) for the support.
 
 ## latest changelog
 
-#### v0.1.1
-- new stuff
-	- ste.pixRotate90: rotates an image 90 degrees, taking care of pixel dimensions
-	- ste.pixBGsubtract: separate people from background (jit.vis.bgsubtract)
-	- ste.pixDepth: estimate the depth of an image
-	- ste.snapshots: substitutes ste.autoSave with additional functionalities: it saves a snapshot to and load snapshot from an external file
-	- ste.3dWorld: "clear" button deleted, world automatically clears its internal texture after 2 seconds after texture or matrix stops coming in.
-
-#### v0.1.0
-- new stuff
-	- ste.localip: reports the computer's local ip(s)
-	- ste.pixFxSlide: trail / smear / slide video fx
-	- ste.pixLumaDisp: displace video pixels based on the luminosity of an other video
-	- ste.getBands~: 64 FFT melBands sound analysis
+#### v0.1.2
+- new snips
+	- ste.hoverEdit: speeds up your snips life, press space bar while hovering on a ste.snippet to temporarily open its window and set values. By [Joshua Hank](https://github.com/Joshnt)
+	- ste.presetter: stores and recalls 8 float values that can be mapped to parameters in other snippets, presets are interpolatable and are saved with the patch and also when exporting a snapshot
+	- ste.connectFloat: cordlessly connects an value to an other one to be controlled
+	- ste.scenes: has been streamlined and its scenes data are now saved withinin the patch snapshot (using the ste.files)
+	- ste.freenect: snip wrapper for jit.freenect.grab, works on M-chip macs and kinects for xbox 360. Coded by [Jean-Marc Pelletier](https://github.com/jmpelletier), ARM version by [Aartcore](https://github.com/aartcore/)
+	- ste.pixFxFlip: flips / mirrors  matrices and textures horizontally and vertically
+	- ste.inOutScaleSlide: is a combination of inScale, outScale and slide, as a multi-snips snippet
 - changes and improvements
-	- improved file loading / text box / dropFile in...
-		- ste.pixVideoTrig
-		- ste.pixVideoScrub
-		- ste.pixVideoLoop
-		- ste.3dEnvironment
-		- ste.3dModelGeom
-		- ste.3dModel
-		- ste.3dPBRmaterial
-		- ste.granular~
-		- ste.audioHitClassifier~
-		- ste.audioClassifier~
-		- ste.audioPlayer~
-		- ste.audioPlayerStereo~
+	- ste.pixCam: added flipX and flipY toggles
+	- ste.files: replaces ste.snapshots (AKA ste.autosave) and ste.folderPath as a single snippet
+	- ste.inRange (also 2d, 3d): replaces ste.inBounds (also 2d, 3d)
+	- ste.getBangsSpeed: replaces ste.bangSpeed
+	- ste.ipLocal: replaces ste.localIp
+	- ste.float: new scripting name, use it with ste.scenes for outside-snips, savable float values

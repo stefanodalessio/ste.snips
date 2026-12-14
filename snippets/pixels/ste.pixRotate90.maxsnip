@@ -4,7 +4,7 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 0,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -27,7 +27,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -38,6 +38,76 @@
                         "enablehscroll": 0,
                         "enablevscroll": 0,
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-40",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1026.0, 496.0, 63.0, 22.0 ],
+                                    "text": "prepend n"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "filename": "getHover.js",
+                                    "id": "obj-6",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1026.0, 525.0, 163.0, 22.0 ],
+                                    "saved_object_attributes": {
+                                        "embed": 0,
+                                        "parameter_enable": 0
+                                    },
+                                    "text": "v8 getHover.js",
+                                    "textfile": {
+                                        "filename": "getHover.js",
+                                        "flags": 0,
+                                        "embed": 0,
+                                        "autowatch": 1
+                                    }
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-131",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 1135.0, 463.0, 118.0, 47.0 ],
+                                    "text": "sends scripting name and hierarchy location over"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-14",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "", "", "", "" ],
+                                    "patching_rect": [ 1026.0, 463.0, 100.0, 22.0 ],
+                                    "saved_object_attributes": {
+                                        "mode": 0
+                                    },
+                                    "text": "hover",
+                                    "varname": "hv_obj"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-94",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 1026.0, 552.0, 132.0, 22.0 ],
+                                    "text": "send ste.snips.hovered",
+                                    "varname": "hv_send"
+                                }
+                            },
                             {
                                 "box": {
                                     "id": "obj-35",
@@ -142,7 +212,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -339,7 +409,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 1,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -937,7 +1007,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1106,7 +1176,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1463,7 +1533,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2443,6 +2513,12 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-40", 0 ],
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-29", 0 ],
                                     "source": [ "obj-17", 0 ]
                                 }
@@ -2553,6 +2629,12 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-6", 0 ],
+                                    "source": [ "obj-40", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-56", 0 ],
                                     "source": [ "obj-42", 0 ]
                                 }
@@ -2586,6 +2668,12 @@
                                 "patchline": {
                                     "destination": [ "obj-61", 0 ],
                                     "source": [ "obj-59", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-94", 0 ],
+                                    "source": [ "obj-6", 0 ]
                                 }
                             },
                             {
@@ -2675,7 +2763,7 @@
                     },
                     "text": "p ste.pixRotate90",
                     "textcolor": [ 0.114268571138382, 0.646994113922119, 1.0, 1.0 ],
-                    "varname": "pixRotate90[1]"
+                    "varname": "pixRotate90"
                 }
             }
         ],
@@ -2705,7 +2793,7 @@
             "objects": "jpatcher",
             "tags": "",
             "description": "95 x 22, containing 1 object",
-            "image": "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"
+            "image": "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"
         },
         "autosave": 0
     }
