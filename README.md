@@ -43,14 +43,25 @@ To [Klaus Obermaier](https://www.exile.at/) for introducing me to Max in 2009, t
 
 to Vienna's [MA7](https://www.wien.gv.at/kultur/abteilung/) for the support.
 
-## latest changelog
+## latest changelogs
+
+#### v0.1.3
+
+- changes and improvements
+	- ste.pixCam: now opens automatically (bug fix) and is horizontally flipped by default
+	- ste.presetter: now works properly
+	- ste.scenes: "recall_first_after_file_load" now works correctly
+	- ste.getMovement: now works with texture input too!
+	- ste.getBrightness: now works with texture input too!
+	- ste.3dMeshwarp: added mask feather and feather curve
+	- ste.cornerpin: new "attentive" toggle, makes handles turn ON and OFF together with snip window (default ON)
 
 #### v0.1.2
 - new snips
 	- ste.hoverEdit: speeds up your snips life, press space bar while hovering on a ste.snippet to temporarily open its window and set values. By [Joshua Hank](https://github.com/Joshnt)
 	- ste.presetter: stores and recalls 8 float values that can be mapped to parameters in other snippets, presets are interpolatable and are saved with the patch and also when exporting a snapshot
-	- ste.connectFloat: cordlessly connects an value to an other one to be controlled
-	- ste.scenes: has been streamlined and its scenes data are now saved withinin the patch snapshot (using the ste.files)
+	- ste.connectFloat: cordlessly connects a value to an other
+	- ste.scenes: has been streamlined and its scenes data are now saved within the patch snapshot (using the ste.files)
 	- ste.freenect: snip wrapper for jit.freenect.grab, works on M-chip macs and kinects for xbox 360. Coded by [Jean-Marc Pelletier](https://github.com/jmpelletier), ARM version by [Aartcore](https://github.com/aartcore/)
 	- ste.pixFxFlip: flips / mirrors  matrices and textures horizontally and vertically
 	- ste.inOutScaleSlide: is a combination of inScale, outScale and slide, as a multi-snips snippet
